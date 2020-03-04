@@ -1,0 +1,1 @@
+I'm currently working on a simple, 2D exploration game which is really just for fun at this point. Making it to learn more about C#. Will probably create at least one more project using C# before moving on to a different language to diversify my profile. I am a student trying to learn more quickly!
